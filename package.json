@@ -1,0 +1,13 @@
+{
+  "name": "express-market",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Tienda EXPRESS MARKET con inventario, pedidos y panel administrativo",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
