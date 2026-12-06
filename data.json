@@ -1,0 +1,24 @@
+{
+  "products": [
+    {"id":"netflix","name":"Netflix","price":2.0,"stock":10,"active":true,"category":"Streaming"},
+    {"id":"hbo-max","name":"HBO Max","price":2.0,"stock":10,"active":true,"category":"Streaming"},
+    {"id":"spotify","name":"Spotify","price":3.0,"stock":10,"active":true,"category":"Streaming"},
+    {"id":"crunchyroll","name":"Crunchyroll","price":2.0,"stock":10,"active":true,"category":"Streaming"},
+    {"id":"youtube-premium","name":"YouTube Premium","price":2.0,"stock":10,"active":true,"category":"Streaming"},
+    {"id":"discord-procode-1-mes","name":"Discord Procode 1 mes","price":2.0,"stock":null,"active":true,"category":"Discord"},
+    {"id":"discord-procode-3-meses","name":"Discord Procode 3 meses","price":3.0,"stock":null,"active":true,"category":"Discord"},
+    {"id":"server-booster","name":"Server Booster","price":2.0,"stock":null,"active":true,"category":"Discord"},
+    {"id":"discord-decorations","name":"Discord Decorations","price":1.0,"stock":null,"active":true,"category":"Discord"},
+    {"id":"robux-250","name":"Robux 250","price":1.8,"stock":null,"active":true,"category":"Robux"},
+    {"id":"robux-500","name":"Robux 500","price":3.25,"stock":null,"active":true,"category":"Robux"},
+    {"id":"robux-1-000","name":"Robux 1,000","price":7.5,"stock":null,"active":true,"category":"Robux"},
+    {"id":"robux-2-000","name":"Robux 2,000","price":15.0,"stock":null,"active":true,"category":"Robux"},
+    {"id":"robux-3-000","name":"Robux 3,000","price":21.5,"stock":null,"active":true,"category":"Robux"},
+    {"id":"robux-4-000","name":"Robux 4,000","price":29.0,"stock":null,"active":true,"category":"Robux"},
+    {"id":"robux-5-000","name":"Robux 5,000","price":36.5,"stock":null,"active":true,"category":"Robux"},
+    {"id":"robux-10-000","name":"Robux 10,000","price":70.0,"stock":null,"active":true,"category":"Robux"},
+    {"id":"cuenta-roblox-og","name":"Cuenta Roblox OG","price":20.0,"stock":null,"active":true,"category":"Cuentas"},
+    {"id":"minecraft-premium","name":"Minecraft Premium","price":7.0,"stock":20,"active":true,"category":"Minecraft"}
+  ],
+  "orders": []
+}
